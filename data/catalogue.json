@@ -31,7 +31,15 @@
    "obtention": "",
    "url": "",
    "videoUrl": "",
-   "images": [],
+   "images": [
+    {
+     "id": "img_2wkubcrxsej",
+     "src": "media/5ee324222824c985.webp",
+     "caption": "",
+     "alt": "Caricature de bruno Ecard portant un Kigurumi de Panda. Image générée par IA",
+     "pos": "bottom-right"
+    }
+   ],
    "titleLines": [
     "mettre les technologies au",
     "service de ceux qui ont volonté d'inclure…",
@@ -74,5 +82,5 @@
   }
  ],
  "pictos": [],
- "updatedAt": "2026-12-08T17:50:33.283Z"
+ "updatedAt": "2026-12-08T18:03:53.292Z"
 }
