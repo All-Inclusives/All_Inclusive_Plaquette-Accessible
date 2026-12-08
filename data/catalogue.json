@@ -1,46 +1,78 @@
 {
-  "version": 1,
-  "title": "ALL-INCLUSIVE",
-  "subtitle": "mettre les technologies au service de ceux qui ont volonté d'inclure… ou besoin d'être inclus !",
-  "author": {
-    "name": "Bruno Ecard"
+ "version": 1,
+ "title": "ALL-INCLUSIVE",
+ "subtitle": "mettre les technologies au service de ceux qui ont volonté d'inclure… ou besoin d'être inclus !",
+ "author": {
+  "name": "Bruno Ecard"
+ },
+ "categories": [
+  {
+   "id": "logiciels",
+   "label": "Logiciels"
   },
-  "categories": [
-    {
-      "id": "logiciels",
-      "label": "Logiciels"
-    },
-    {
-      "id": "extensions",
-      "label": "Extensions"
-    },
-    {
-      "id": "impression3d",
-      "label": "Impression 3D"
-    }
-  ],
-  "pictos": [],
-  "updatedAt": "2026-12-08T17:38:25.978Z",
-  "sheets": [
-    {
-      "id": "sheet_cover",
-      "kind": "title",
-      "categoryId": "",
-      "name": "ALL-INCLUSIVE",
-      "kicker": "",
-      "lead": "",
-      "description": "",
-      "obtention": "",
-      "url": "",
-      "videoUrl": "",
-      "images": [],
-      "titleLines": [
-        "mettre les technologies au",
-        "service de ceux qui ont volonté d'inclure…",
-        "ou besoin d'être inclus !"
-      ],
-      "sectionNumber": "",
-      "pictoIds": []
-    }
-  ]
+  {
+   "id": "extensions",
+   "label": "Extensions"
+  },
+  {
+   "id": "impression3d",
+   "label": "Impression 3D"
+  }
+ ],
+ "sheets": [
+  {
+   "id": "sheet_cover",
+   "kind": "title",
+   "categoryId": "",
+   "name": "ALL-INCLUSIVE",
+   "kicker": "",
+   "lead": "",
+   "description": "",
+   "obtention": "",
+   "url": "",
+   "videoUrl": "",
+   "images": [],
+   "titleLines": [
+    "mettre les technologies au",
+    "service de ceux qui ont volonté d'inclure…",
+    "ou besoin d'être inclus !"
+   ],
+   "sectionNumber": "",
+   "pictoIds": []
+  },
+  {
+   "id": "sheet_accessibility",
+   "kind": "title",
+   "categoryId": "extensions",
+   "name": "Accessibility Suite",
+   "kicker": "All-Inclusive",
+   "lead": "Et si on accessibilisait le web en général ?",
+   "description": "Souvent naviguer sur internet avec un handicap est une gageure, vous passez votre temps à chercher le bouton des options d'accessibilité d'un site (quand il y en a…) vous faites vos réglages en fonction de vos besoins pour peu que le site les proposent et quand vous changez de site internet, c'est rebelote.\n\nEt si on essayait plutôt de ne faire ces réglages qu'une fois et qu'ils s'appliquent à toute votre navigation ? Et tout cela en téléchargeant une simple extension de navigateur !",
+   "obtention": "Fonctionne sur les navigateurs dont le moteur est Blink (Chrome, Edge, Opera, Brave…) et les navigateurs utilisant le moteur Gecko (Firefox). Détails via le QR code en haut à droite.",
+   "url": "",
+   "videoUrl": "",
+   "images": [],
+   "titleLines": [],
+   "sectionNumber": "",
+   "pictoIds": []
+  },
+  {
+   "id": "sheet_typifluence",
+   "kind": "example",
+   "categoryId": "logiciels",
+   "name": "Typifluence",
+   "kicker": "All-Inclusive",
+   "lead": "Et si on facilitait la dyslazeazeexie ?",
+   "description": "zerzerzer",
+   "obtention": "",
+   "url": "",
+   "videoUrl": "",
+   "images": [],
+   "titleLines": [],
+   "sectionNumber": "",
+   "pictoIds": []
+  }
+ ],
+ "pictos": [],
+ "updatedAt": "2026-12-08T17:47:02.466Z"
 }
