@@ -205,6 +205,52 @@
    "pictoIds": [
     "picto_5awue7xd4pn"
    ]
+  },
+  {
+   "id": "sheet_sjfyojq6bfa",
+   "kind": "title",
+   "categoryId": "logiciels",
+   "name": "Outillage Physique",
+   "kicker": "Dans ce chapitre retrouvez l'",
+   "lead": "",
+   "description": "",
+   "obtention": "",
+   "url": "",
+   "videoUrl": "",
+   "images": [],
+   "titleLines": [
+    "Tout ce qui s'installe, s'imprime sur papier ou en 3D.",
+    "",
+    ""
+   ],
+   "sectionNumber": "",
+   "pictoIds": [],
+   "locked": false
+  },
+  {
+   "id": "sheet_j2nvnj0w429",
+   "kind": "sheet",
+   "categoryId": "impression3d",
+   "name": "Raporteur",
+   "kicker": "All-Inclusive",
+   "lead": "Et si votre enfant comprenait comment utiliser un rapporteur?",
+   "description": "Ce rapporteur à été modélisé pour accompagné les élèves qui apprennent à utiliser un rapporteur.\n\nPlus épais qu'un rapporteur traditionnel il est plus facile à placer déplacé sur la page.\nCelui n'est pas transparent, pour éviter les confusions entre les lignes du cahier et l'angle à mesurer.\nIl est gradué dans un seul sens pour commencer l'apprentissage en douceur.\nLes graduations sont plus grosses pour aider les élèves avec un problème de vue. L'impression 3d permet également de choisir le contraste entre le corps et les graduations, permettant aux daltoniens d'avoir le contraste et les colorations qu'ils voient, vraiment!\nEnfin, le bras rotatif amovible permet d'apprendre doucement puis de désétayer quand la maitrise le permet.\n",
+   "obtention": "",
+   "url": "https://www.thingiverse.com/thing:7435976",
+   "videoUrl": "",
+   "images": [
+    {
+     "id": "img_ltigvj5eerc",
+     "src": "media/e927e88dda8e0ae0.webp",
+     "caption": "",
+     "alt": "Photo du rapporteur imprimé en 3d sur un fond centimétrés."
+    }
+   ],
+   "titleLines": [],
+   "sectionNumber": "",
+   "pictoIds": [
+    "picto_ubxqj9ixd7k"
+   ]
   }
  ],
  "pictos": [
@@ -263,5 +309,5 @@
    "note": "Fonctionne sur le moteur d'affichage Blink de Firefox et donc les navigateurs dérivés"
   }
  ],
- "updatedAt": "2026-12-11T15:05:18.909Z"
+ "updatedAt": "2026-12-11T16:32:29.015Z"
 }
