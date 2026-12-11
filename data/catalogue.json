@@ -21,6 +21,25 @@
  ],
  "sheets": [
   {
+   "id": "sheet_ts2549fkz7k",
+   "kind": "carte",
+   "categoryId": "logiciels",
+   "name": "Bruno ECARD",
+   "kicker": "All-Inclusive, Fondateur",
+   "lead": "",
+   "description": "Mettre les nouvelles technologies au service de l'accessibilité!",
+   "obtention": "",
+   "url": "https://all-inclusives.github.io/All_Inclusive_Plaquette-Accessible/",
+   "videoUrl": "",
+   "images": [],
+   "titleLines": [],
+   "sectionNumber": "",
+   "pictoIds": [],
+   "email": "bruno.ecard@gmail.com",
+   "site": "https://www.all-inclusive.ovh/",
+   "locked": true
+  },
+  {
    "id": "sheet_bc1xdat9xic",
    "kind": "title",
    "categoryId": "logiciels",
@@ -262,8 +281,8 @@
    "name": "Raporteur",
    "kicker": "All-Inclusive",
    "lead": "Et si votre enfant comprenait comment utiliser un rapporteur?",
-   "description": "Ce rapporteur à été modélisé pour accompagné les élèves qui apprennent à utiliser un rapporteur.\n\nPlus épais qu'un rapporteur traditionnel il est plus facile à placer déplacé sur la page.\nCelui n'est pas transparent, pour éviter les confusions entre les lignes du cahier et l'angle à mesurer.\nIl est gradué dans un seul sens pour commencer l'apprentissage en douceur.\nLes graduations sont plus grosses pour aider les élèves avec un problème de vue. L'impression 3d permet également de choisir le contraste entre le corps et les graduations, permettant aux daltoniens d'avoir le contraste et les colorations qu'ils voient, vraiment!\nEnfin, le bras rotatif amovible permet d'apprendre doucement puis de désétayer quand la maitrise le permet.\n",
-   "obtention": "",
+   "description": "Ce rapporteur à été modélisé pour accompagné les élèves qui apprennent à utiliser un rapporteur.\n\nEt **annuler les 3 points de frictions** que rencontre les **élèves porteurs de TND**\n\nA savoir la **trop faible épaisseur** qui rends difficile la manipulation.\nLa **transparence** qui conduit parfois a confondre le tracé a mesurer et les lignes du cahier.\nLa **graduation dans les deux sens** qui est confusante.\n\n==Plus épais== qu'un rapporteur traditionnel il est plus facile à placer déplacé sur la page.\nCelui n'est ==pas transparent==, pour éviter les confusions entre les lignes du cahier et l'angle à mesurer.\nIl est ==gradué dans un seul== sens pour commencer l'apprentissage en douceur.\nLes graduations sont plus grosses pour aider les élèves avec un problème de vue. L'impression 3d permet également de choisir le contraste entre le corps et les graduations, permettant aux daltoniens d'avoir le contraste et les colorations qu'ils voient, vraiment!\nEnfin, le bras rotatif amovible permet d'apprendre doucement puis de désétayer quand la maitrise le permet.\n",
+   "obtention": "Téléchargez le fichier STL sur thingiverse par le lien cliquer ici ou le QR code et imprimez le en 3D chez vous, ou dans un FABLAB, ou encore si vous avez la chance d'être équipé par les imprimantes 3d de votre établissement scolaire. Sinon contactez moi pour une impression par envoi postal.",
    "url": "https://www.thingiverse.com/thing:7435976",
    "videoUrl": "",
    "images": [
@@ -282,23 +301,45 @@
    "locked": true
   },
   {
-   "id": "sheet_ts2549fkz7k",
-   "kind": "carte",
+   "id": "sheet_qbbrausfqr4",
+   "kind": "sheet",
    "categoryId": "logiciels",
-   "name": "Bruno ECARD",
-   "kicker": "All-Inclusive, Fondateur",
-   "lead": "",
-   "description": "Mettre les nouvelles technologies au service de l'accessibilité!",
-   "obtention": "",
-   "url": "https://all-inclusives.github.io/All_Inclusive_Plaquette-Accessible/",
-   "videoUrl": "",
-   "images": [],
+   "name": "Générateur de Lignages",
+   "kicker": "All-Inclusive",
+   "lead": "Et si les daltoniens pouvaient voir le papier millimétré!",
+   "description": "\nLe générateur de lignage all-Inclusive vous permet de générer l'ensemble des lignages suivant:\n\nSeyes\nGurvan\nQuadrillé (1mm*1mm + une ligne forte toutes les 5 lignes pour du papier millimétré)\nInterligne simple élargi\nRepérage par couleur (terre, herbe, ciel)\nPortées musicales\nNid d’Abeille pour les chimistes qui doivent dessiner des molécules.\n\n\nPour l'ensemble de ces lignages vous pouvez, au choix:\n\nGénérer une page A4 du lignage de votre choix, cela peut dépanner quand ont est en galère le dimanche matin pour faire les devoirs.\n\nGénérer un bloc du lignage choisi au format image en en choisissant les dimensions, puis l'importer la ou vous en avez besoin, (word, openoffice, canva...)\n\nLui donner les dimensions choisie lors de la génération et retrouver ainsi le lignage qui répond à votre besoin, avec les couleurs que vous ou votre enfant/utilisateur à besoin.",
+   "obtention": "Tout se fait via le site internet, sans la moindre information à partager.",
+   "url": "https://www.all-inclusive.ovh/?page_id=176",
+   "videoUrl": "https://www.youtube.com/watch?v=BKSt9FKj3v4",
+   "images": [
+    {
+     "id": "img_jdlmvo1xa5i",
+     "src": "media/58f8e6405874a638.webp",
+     "caption": "",
+     "alt": "Exemple de lignage papier millimétré"
+    },
+    {
+     "id": "img_x9av3s9xa6h",
+     "src": "media/c988ce09e2190a65.webp",
+     "caption": "",
+     "alt": "Exemple de lignage papier millimétré"
+    },
+    {
+     "id": "img_romj8q3xa83",
+     "src": "media/030d4be8e02cd860.webp",
+     "caption": "",
+     "alt": "Exemple de lignage papier Gurvan"
+    },
+    {
+     "id": "img_gwbobx4xaae",
+     "src": "media/5c635913d272b027.webp",
+     "caption": "",
+     "alt": "Exemple de lignage papier Séyès"
+    }
+   ],
    "titleLines": [],
    "sectionNumber": "",
-   "pictoIds": [],
-   "email": "bruno.ecard@gmail.com",
-   "site": "https://www.all-inclusive.ovh/",
-   "locked": true
+   "pictoIds": []
   }
  ],
  "pictos": [
@@ -357,5 +398,5 @@
    "note": "Fonctionne sur le moteur d'affichage Blink de Firefox et donc les navigateurs dérivés"
   }
  ],
- "updatedAt": "2026-12-11T21:47:20.345Z"
+ "updatedAt": "2026-12-11T22:23:10.346Z"
 }
