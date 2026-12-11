@@ -109,7 +109,8 @@
    ],
    "titleLines": [],
    "sectionNumber": "",
-   "pictoIds": []
+   "pictoIds": [],
+   "locked": true
   },
   {
    "id": "sheet_zm0ig2w7kgq",
@@ -161,7 +162,7 @@
    ],
    "sectionNumber": "",
    "pictoIds": [],
-   "locked": false
+   "locked": true
   },
   {
    "id": "sheet_iafn4akpl9q",
@@ -204,6 +205,32 @@
    "sectionNumber": "",
    "pictoIds": [
     "picto_5awue7xd4pn"
+   ],
+   "locked": true
+  },
+  {
+   "id": "sheet_sosq9nmixfw",
+   "kind": "sheet",
+   "categoryId": "logiciels",
+   "name": "Typifluence",
+   "kicker": "All-Inclusive",
+   "lead": "Et si on parlait de ==fluence Typographique==? Et d'ailleurs ==KESAKO==?",
+   "description": "\nUn outil destiné à tester la fluence typographique de vos enfants, patients ou même la votre, en effet, si l’on doit parler de ==police de caractères adaptées==, autant savoir la quelle est ==efficace pour répondre aux besoins== de celui pour qui nous envisageons de l’utiliser.\nDonc, en suivant le lien suivant, vous arriverez sur la page de mon projet appelé Typifluence, celui-ci fonctionne simplement, soit vous sélectionnez un texte parmi ceux proposé, soit vous collez le votre qui sera intégré à la banque de textes proposés.\n\nCelle-ci est en cours de construction, je vais y ajouter des extraits de textes de 400 mots pour un ou deux ouvrages de référence du programme éducation national pour les niveaux scolaires concernés du Cp à la terminale filières pro incluses.\n\nDans le monde pro, vous pouvez également faire un test avec un texte de votre domaine et son jargon.\n\nVous pouvez également tester la fatigue visuelle en essayant divers assemblage de couleur de fonds et de textes pour les utilisateurs ayant des problèmes de vues.\n\nEn espérant que cet outil trouve son public et que les polices de caractères adaptées se démocratisent afin d’accompagner tous ceux qui en ont besoin.",
+   "obtention": "C'est un site internet pensé pour un affichage sur écran, mais vous pouvez imprimer les tests Au format A4, c'est pensé pour.",
+   "url": "https://www.all-inclusive.ovh/?page_id=189",
+   "videoUrl": "https://www.youtube.com/watch?v=ciFZAn4sI1c&t=24s",
+   "images": [
+    {
+     "id": "img_6soy386z4m7",
+     "src": "media/a6bb70ce27c1c6d0.webp",
+     "caption": "",
+     "alt": "Capture d'écran de l'interface de l'outil Typifluence."
+    }
+   ],
+   "titleLines": [],
+   "sectionNumber": "",
+   "pictoIds": [
+    "picto_9jw9e04xd7s"
    ]
   },
   {
@@ -225,7 +252,7 @@
    ],
    "sectionNumber": "",
    "pictoIds": [],
-   "locked": false
+   "locked": true
   },
   {
    "id": "sheet_j2nvnj0w429",
@@ -250,7 +277,8 @@
    "sectionNumber": "",
    "pictoIds": [
     "picto_ubxqj9ixd7k"
-   ]
+   ],
+   "locked": true
   }
  ],
  "pictos": [
@@ -309,5 +337,5 @@
    "note": "Fonctionne sur le moteur d'affichage Blink de Firefox et donc les navigateurs dérivés"
   }
  ],
- "updatedAt": "2026-12-11T16:32:29.015Z"
+ "updatedAt": "2026-12-11T17:45:54.654Z"
 }
