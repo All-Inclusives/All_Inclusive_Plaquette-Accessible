@@ -1,5 +1,5 @@
-/* Plaquette All-Inclusive — service worker mxkaqh48 */
-const VERSION = "mxkaqh48"
+/* Plaquette All-Inclusive — service worker mxkgzipw */
+const VERSION = "mxkgzipw"
 const CACHE = 'plaquette-' + VERSION
 const CORE = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png']
 

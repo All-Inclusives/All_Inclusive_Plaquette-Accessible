@@ -308,7 +308,20 @@
    "obtention": "CATZZ ne bloque aucune touche, ne modifie aucun événement et ne lit jamais le texte que vous saisissez. Aucune donnée n'est envoyée sur Internet.\n",
    "url": "ms-windows-store://pdp/?productid=9P333W07H33L",
    "videoUrl": "",
-   "images": [],
+   "images": [
+    {
+     "id": "img_rifb7fyqabj",
+     "src": "media/f64f776c33c72d03.webp",
+     "caption": "",
+     "alt": "Capture d'écran CATZZ activé affichage raccourcis clavier"
+    },
+    {
+     "id": "img_n7zn9bzxicw",
+     "src": "media/511bd0648d486621.webp",
+     "caption": "",
+     "alt": "Capture d'écran CATZZ activé affichage curseur visibilisé"
+    }
+   ],
    "titleLines": [],
    "sectionNumber": "",
    "pictoIds": [
@@ -419,5 +432,5 @@
    "note": "Fonctionne sur le moteur d'affichage Blink de Firefox et donc les navigateurs dérivés"
   }
  ],
- "updatedAt": "2026-12-12T10:52:55.074Z"
+ "updatedAt": "2026-12-12T13:47:47.105Z"
 }
