@@ -326,7 +326,8 @@
    "sectionNumber": "",
    "pictoIds": [
     "picto_40inec3xd7o"
-   ]
+   ],
+   "locked": true
   },
   {
    "id": "sheet_sjfyojq6bfa",
@@ -372,6 +373,38 @@
    "sectionNumber": "",
    "pictoIds": [
     "picto_ubxqj9ixd7k"
+   ],
+   "locked": true
+  },
+  {
+   "id": "sheet_akg5f62kffi",
+   "kind": "sheet",
+   "categoryId": "logiciels",
+   "name": "Arborescence Maker",
+   "kicker": "All-Inclusive",
+   "lead": "Et si on aidaient les usagers à organiser correctement leurs espaces numériques?",
+   "description": "Une arborescence (série de dossier ou de sous dossiers) de fichiers bien rangée sur la clé USB ou l’ordinateur adapté de votre enfant pour simplifier la gestion des fichiers entre vous et le ou les enseignants.\n\nAvec All-Inclusive Arborescence Maker, c’est fait en quelques clics. Ce petit exécutable vous proposera de déployer une arborescence toute prête pour que vous, votre enfant et les autres personnes qui encadrent sa scolarité sachiez exactement ou va quel fichiers et cela de façon clair et pratique.\n\nOrganisée pour correspondre à ses besoins, chaque matière à son pictogramme, chaque sous dossier à sa couleur, idéal pour l'aider lui et les autres personnes qui gravitent autour de sa scolarité.\n\nPour le collège comme pour le lycée, vous pouvez générer des dossiers par matières, par ordre alphabétique, ou encore en les définissants vous mêmes noms et pictos selon vos besoins.",
+   "obtention": "",
+   "url": "https://onedrive.live.com/?id=%2Fpersonal%2Fed59d7d23189537b%2FDocuments%2FApplications%2FAll%2DInclusive%20Arborescence%20Maker%2Eexe&listurl=%2Fpersonal%2Fed59d7d23189537b%2FDocuments&e=Fjt0Gr&migratedtospo=true&parent=%2Fpersonal%2Fed59d7d23189537b%2FDocuments%2FApplications&redeem=aHR0cHM6Ly8xZHJ2Lm1zL3UvYy9lZDU5ZDdkMjMxODk1MzdiL0lRQ3ZucnZKVURwV1FvMjNlaFUyVVlHUkFhcmwxRTJWQ3I1TnJzNWRSZ21YSWJrP2U9Rmp0MEdy&ga=1",
+   "videoUrl": "",
+   "images": [
+    {
+     "id": "img_qrzs0p9yvs2",
+     "src": "media/2671b8b3b10a62d8.webp",
+     "caption": "",
+     "alt": "Exemple d'arborescence alphabétiques noir et blanc ou couleur"
+    },
+    {
+     "id": "img_wjyrgygyvsu",
+     "src": "media/2caf9befdf95b4eb.webp",
+     "caption": "",
+     "alt": "Exemple d'arborescence pictographique"
+    }
+   ],
+   "titleLines": [],
+   "sectionNumber": "",
+   "pictoIds": [
+    "picto_40inec3xd7o"
    ],
    "locked": true
   }
@@ -432,5 +465,5 @@
    "note": "Fonctionne sur le moteur d'affichage Blink de Firefox et donc les navigateurs dérivés"
   }
  ],
- "updatedAt": "2026-12-12T13:47:47.105Z"
+ "updatedAt": "2026-12-12T17:32:49.448Z"
 }
