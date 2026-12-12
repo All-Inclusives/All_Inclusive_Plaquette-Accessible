@@ -342,7 +342,25 @@
    "pictoIds": [
     "picto_ubxqj9ixd7k"
    ],
-   "locked": false
+   "locked": true
+  },
+  {
+   "id": "sheet_z6hjov0bi91",
+   "kind": "sheet",
+   "categoryId": "logiciels",
+   "name": "CATZZ",
+   "kicker": "All-Inclusive",
+   "lead": "Et si vous rendiez accessible vos présentation et vidéos YouTube!",
+   "description": "CATZZ rend visibles les actions de la souris et du clavier à l'écran, pour vos tutoriels, vos démonstrations et vos captations vidéo.\n\nUn halo entoure le curseur et change de couleur à chaque clic : vous distinguez immédiatement un clic gauche d'un clic droit ou d'un clic molette. Une onde accompagne chaque clic. Les effets sont dessinés au-dessus du bureau et restent visibles dans OBS, Teams, Zoom ou tout autre logiciel de capture.\n\nLe projecteur assombrit le reste de l'écran autour d'une zone nette : un cercle, un carré, ou une bande de lecture pleine largeur pour suivre un texte ligne par ligne. La loupe agrandit la zone survolée sans capture plein écran.\n\nLe module de touches affiche les touches et les combinaisons utilisées, dans une police lisible, à l'emplacement de votre choix parmi six positions. Un filtre permet de n'afficher que les combinaisons avec Ctrl, Alt, Maj ou Windows, pour ne pas encombrer l'écran pendant une saisie classique.\nTout se règle depuis une fenêtre unique et s'applique immédiatement : couleurs, tailles, durées, raccourcis globaux, masquage automatique après inactivité. Jusqu'à huit profils permettent de retrouver une configuration complète en un clic. Les réglages sont conservés d'une session à l'autre.\n\nDéveloppé par Bruno Ecard pour ALL-INCLUSIVE.\n",
+   "obtention": "CATZZ ne bloque aucune touche, ne modifie aucun événement et ne lit jamais le texte que vous saisissez. Aucune donnée n'est envoyée sur Internet.\n",
+   "url": "ms-windows-store://pdp/?productid=9P333W07H33L",
+   "videoUrl": "",
+   "images": [],
+   "titleLines": [],
+   "sectionNumber": "",
+   "pictoIds": [
+    "picto_40inec3xd7o"
+   ]
   }
  ],
  "pictos": [
@@ -401,5 +419,5 @@
    "note": "Fonctionne sur le moteur d'affichage Blink de Firefox et donc les navigateurs dérivés"
   }
  ],
- "updatedAt": "2026-12-12T10:17:20.324Z"
+ "updatedAt": "2026-12-12T10:50:37.984Z"
 }
