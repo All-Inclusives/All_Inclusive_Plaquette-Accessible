@@ -254,53 +254,6 @@
    "locked": true
   },
   {
-   "id": "sheet_sjfyojq6bfa",
-   "kind": "title",
-   "categoryId": "logiciels",
-   "name": "Outillage Physique",
-   "kicker": "Dans ce chapitre retrouvez l'",
-   "lead": "",
-   "description": "",
-   "obtention": "",
-   "url": "",
-   "videoUrl": "",
-   "images": [],
-   "titleLines": [
-    "Tout ce qui s'installe, s'imprime sur papier ou en 3D.",
-    "",
-    ""
-   ],
-   "sectionNumber": "",
-   "pictoIds": [],
-   "locked": true
-  },
-  {
-   "id": "sheet_j2nvnj0w429",
-   "kind": "sheet",
-   "categoryId": "impression3d",
-   "name": "Raporteur",
-   "kicker": "All-Inclusive",
-   "lead": "Et si votre enfant comprenait comment utiliser un rapporteur?",
-   "description": "Ce rapporteur à été modélisé pour accompagné les élèves qui apprennent à utiliser un rapporteur.\n\nEt **annuler les 3 points de frictions** que rencontre les **élèves porteurs de TND**\n\nA savoir la **trop faible épaisseur** qui rends difficile la manipulation.\nLa **transparence** qui conduit parfois a confondre le tracé a mesurer et les lignes du cahier.\nLa **graduation dans les deux sens** qui est confusante.\n\n==Plus épais== qu'un rapporteur traditionnel il est plus facile à placer déplacé sur la page.\nCelui n'est ==pas transparent==, pour éviter les confusions entre les lignes du cahier et l'angle à mesurer.\nIl est ==gradué dans un seul== sens pour commencer l'apprentissage en douceur.\nLes graduations sont plus grosses pour aider les élèves avec un problème de vue. L'impression 3d permet également de choisir le contraste entre le corps et les graduations, permettant aux daltoniens d'avoir le contraste et les colorations qu'ils voient, vraiment!\nEnfin, le bras rotatif amovible permet d'apprendre doucement puis de désétayer quand la maitrise le permet.\n",
-   "obtention": "Téléchargez le fichier STL sur thingiverse par le lien cliquer ici ou le QR code et imprimez le en 3D chez vous, ou dans un FABLAB, ou encore si vous avez la chance d'être équipé par les imprimantes 3d de votre établissement scolaire. Sinon contactez moi pour une impression par envoi postal.",
-   "url": "https://www.thingiverse.com/thing:7435976",
-   "videoUrl": "",
-   "images": [
-    {
-     "id": "img_ltigvj5eerc",
-     "src": "media/e927e88dda8e0ae0.webp",
-     "caption": "",
-     "alt": "Photo du rapporteur imprimé en 3d sur un fond centimétrés."
-    }
-   ],
-   "titleLines": [],
-   "sectionNumber": "",
-   "pictoIds": [
-    "picto_ubxqj9ixd7k"
-   ],
-   "locked": true
-  },
-  {
    "id": "sheet_qbbrausfqr4",
    "kind": "sheet",
    "categoryId": "logiciels",
@@ -339,7 +292,57 @@
    ],
    "titleLines": [],
    "sectionNumber": "",
-   "pictoIds": []
+   "pictoIds": [
+    "picto_9jw9e04xd7s"
+   ],
+   "locked": true
+  },
+  {
+   "id": "sheet_sjfyojq6bfa",
+   "kind": "title",
+   "categoryId": "logiciels",
+   "name": "Outillage Physique",
+   "kicker": "Dans ce chapitre retrouvez l'",
+   "lead": "",
+   "description": "",
+   "obtention": "",
+   "url": "",
+   "videoUrl": "",
+   "images": [],
+   "titleLines": [
+    "Tout ce qui s'installe, s'imprime sur papier ou en 3D.",
+    "",
+    ""
+   ],
+   "sectionNumber": "",
+   "pictoIds": [],
+   "locked": true
+  },
+  {
+   "id": "sheet_j2nvnj0w429",
+   "kind": "sheet",
+   "categoryId": "impression3d",
+   "name": "Raporteur",
+   "kicker": "All-Inclusive",
+   "lead": "Et si votre enfant comprenait comment utiliser un rapporteur?",
+   "description": "Ce rapporteur à été modélisé pour accompagné les élèves qui apprennent à utiliser un rapporteur.\n\nEt **annuler les 3 points de frictions** que rencontre les **élèves porteurs de TND**\n\nA savoir la **trop faible épaisseur** qui rends difficile la manipulation.\nLa **transparence** qui conduit parfois a confondre le tracé a mesurer et les lignes du cahier.\nLa **graduation dans les deux sens** qui est confusante.\n\n==Plus épais== qu'un rapporteur traditionnel il est plus facile à placer déplacer sur la page.\nCelui-ci n'est ==pas transparent==, pour éviter les confusions entre les lignes du cahier et l'angle à mesurer.\nIl est ==gradué dans un seul sens== pour commencer l'apprentissage en douceur.\nLes graduations sont plus grosses pour aider les élèves avec un problème de vue. L'impression 3d permet également de choisir le contraste entre le corps et les graduations, permettant aux daltoniens d'avoir le contraste et les colorations qu'ils voient, vraiment!\nEnfin, le bras rotatif amovible permet d'apprendre doucement puis de désétayer quand la maitrise le permet.\n",
+   "obtention": "Téléchargez le fichier STL sur thingiverse par le lien cliquer ici ou le QR code et imprimez le en 3D chez vous, ou dans un FABLAB, ou encore si vous avez la chance d'être équipé par les imprimantes 3d de votre établissement scolaire. Sinon contactez moi pour une impression par envoi postal.",
+   "url": "https://www.thingiverse.com/thing:7435976",
+   "videoUrl": "",
+   "images": [
+    {
+     "id": "img_ltigvj5eerc",
+     "src": "media/e927e88dda8e0ae0.webp",
+     "caption": "",
+     "alt": "Photo du rapporteur imprimé en 3d sur un fond centimétrés."
+    }
+   ],
+   "titleLines": [],
+   "sectionNumber": "",
+   "pictoIds": [
+    "picto_ubxqj9ixd7k"
+   ],
+   "locked": false
   }
  ],
  "pictos": [
@@ -398,5 +401,5 @@
    "note": "Fonctionne sur le moteur d'affichage Blink de Firefox et donc les navigateurs dérivés"
   }
  ],
- "updatedAt": "2026-12-11T22:23:10.346Z"
+ "updatedAt": "2026-12-12T10:17:20.324Z"
 }
