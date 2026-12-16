@@ -17,6 +17,10 @@
   {
    "id": "impression3d",
    "label": "Impression 3D"
+  },
+  {
+   "id": "cat_at2mk2v7b94",
+   "label": "Site internet page d'information"
   }
  ],
  "sheets": [
@@ -129,7 +133,7 @@
    "titleLines": [],
    "sectionNumber": "",
    "pictoIds": [],
-   "locked": false
+   "locked": true
   },
   {
    "id": "sheet_zm0ig2w7kgq",
@@ -181,7 +185,8 @@
    ],
    "sectionNumber": "",
    "pictoIds": [],
-   "locked": true
+   "locked": true,
+   "isSection": true
   },
   {
    "id": "sheet_iafn4akpl9q",
@@ -380,7 +385,8 @@
    ],
    "sectionNumber": "",
    "pictoIds": [],
-   "locked": true
+   "locked": true,
+   "isSection": true
   },
   {
    "id": "sheet_j2nvnj0w429",
@@ -407,6 +413,24 @@
     "picto_ubxqj9ixd7k"
    ],
    "locked": true
+  },
+  {
+   "id": "sheet_neo6fy917ih",
+   "kind": "sheet",
+   "categoryId": "cat_at2mk2v7b94",
+   "name": "Support au dialogue",
+   "kicker": "All-Inclusive",
+   "lead": "Faciliter la compréhension de l'école et l'identification des interlocuteurs scolaires et périphériques à la scolarité. ",
+   "description": "\nUne infographie accessible et multilingues qui permet d'accompagner les parents vers une meilleur compréhension de l'école, de ses fonctionnements et des interlocuteurs en fonction du cycle, du besoin et des spécificités des familles.",
+   "obtention": "Libre d'usage évidement, c'est un outils d'information.",
+   "url": "https://all-inclusives.github.io/l-cole_en_France-et-les-dispositifs-d-inclusions/",
+   "videoUrl": "",
+   "images": [],
+   "titleLines": [],
+   "sectionNumber": "",
+   "pictoIds": [
+    "picto_9jw9e04xd7s"
+   ]
   }
  ],
  "pictos": [
@@ -465,5 +489,5 @@
    "note": "Fonctionne sur le moteur d'affichage Blink de Firefox et donc les navigateurs dérivés"
   }
  ],
- "updatedAt": "2026-12-13T14:24:02.334Z"
+ "updatedAt": "2026-12-16T09:53:28.999Z"
 }
