@@ -425,7 +425,20 @@
    "obtention": "Libre d'usage évidement, c'est un outils d'information.",
    "url": "https://all-inclusives.github.io/l-cole_en_France-et-les-dispositifs-d-inclusions/",
    "videoUrl": "",
-   "images": [],
+   "images": [
+    {
+     "id": "img_8yrt8pxkl2s",
+     "src": "media/84af0b5453784c2b.webp",
+     "caption": "",
+     "alt": "Capture d'écran présentant l'infographie disponible en ligne en version Française"
+    },
+    {
+     "id": "img_93zy88pltip",
+     "src": "media/28af784d9970b620.webp",
+     "caption": "",
+     "alt": "Capture d'écran présentant l'infographie disponible en ligne en version Arabe"
+    }
+   ],
    "titleLines": [],
    "sectionNumber": "",
    "pictoIds": [
@@ -489,5 +502,5 @@
    "note": "Fonctionne sur le moteur d'affichage Blink de Firefox et donc les navigateurs dérivés"
   }
  ],
- "updatedAt": "2026-12-16T09:53:28.999Z"
+ "updatedAt": "2026-12-16T10:01:17.246Z"
 }
