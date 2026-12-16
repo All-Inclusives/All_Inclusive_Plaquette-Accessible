@@ -444,6 +444,24 @@
    "pictoIds": [
     "picto_9jw9e04xd7s"
    ]
+  },
+  {
+   "id": "sheet_c3ofbrv115h",
+   "kind": "sheet",
+   "categoryId": "logiciels",
+   "name": "Pics2Mots",
+   "kicker": "All-Inclusive",
+   "lead": "un moteur pour faire parler des pictogrammes et en deux langues!",
+   "description": "**Attention** pour le moment c'est un ==moteur de conception d'imagiers==, qui embarque un ==petit LLM== permettant d'associer une oralisation avec une réelle prosodie française mais aussi dans 8 langues.\n\nPour le moment les imagiers que vous créez restent affichés dans ce moteur, à terme ils pourront sortir et être affichés indépendamment du moteur de façon consultable et interactive avec une interface plus légère.\n\nLes pictogrammes proviennent de la banque de l'ARAASAC une association espagnole orientée vers la ==C==ommunication ==N==on ==V==erbale et la ==C==ommunication ==A==lternative ==A==ugmentée, la base de données est riche de +ou- 70 000 entrée.\n\nLe but de l'outils est de permettre aux élèves, à leurs familles de travailler le vocabulaire avec une possibilité d'oralisation.\n\nIn fine de permettre au utilisateur non verbaux de s'exprimer par le biais de pictogrammes, je travaille sur la lemmatisation afin de passer de \"je\" \"vouloir\" \"manger\" \"pomme\" à \"je veux manger une pomme\".\n\nDonc pour le moment si vous voulez tester la création d'imagiers et les options d'oralisation et suggérer des fonctionnalités n'hésitez pas!",
+   "obtention": "A tester, avis bienvenus.",
+   "url": "https://all-inclusives.github.io/pics2mots/",
+   "videoUrl": "",
+   "images": [],
+   "titleLines": [],
+   "sectionNumber": "",
+   "pictoIds": [
+    "picto_2yiif5h409n"
+   ]
   }
  ],
  "pictos": [
@@ -500,7 +518,12 @@
    "name": "Logo Firefox",
    "src": "media/2b4a074f7caa7f21.svg",
    "note": "Fonctionne sur le moteur d'affichage Blink de Firefox et donc les navigateurs dérivés"
+  },
+  {
+   "id": "picto_2yiif5h409n",
+   "name": "engine motor svgrepo com",
+   "src": "media/16bdb165d1a18bb7.svg"
   }
  ],
- "updatedAt": "2026-12-16T10:49:50.355Z"
+ "updatedAt": "2026-12-16T21:30:51.935Z"
 }
