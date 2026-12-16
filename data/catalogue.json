@@ -422,7 +422,7 @@
    "kicker": "All-Inclusive",
    "lead": "Faciliter la compréhension de l'école et l'identification des interlocuteurs scolaires et périphériques à la scolarité. ",
    "description": "\nUne infographie accessible et multilingues qui permet d'accompagner les parents vers une meilleure compréhension de l'école, de ses fonctionnements et des interlocuteurs en fonction du cycle, du besoin et des spécificités des familles.",
-   "obtention": "Libre d'usage évidement, c'est un outils d'information.",
+   "obtention": "Libre d'usage évidement, c'est un outil d'information.",
    "url": "https://all-inclusives.github.io/l-cole_en_France-et-les-dispositifs-d-inclusions/",
    "videoUrl": "",
    "images": [
@@ -502,5 +502,5 @@
    "note": "Fonctionne sur le moteur d'affichage Blink de Firefox et donc les navigateurs dérivés"
   }
  ],
- "updatedAt": "2026-12-16T10:49:37.661Z"
+ "updatedAt": "2026-12-16T10:49:50.355Z"
 }
